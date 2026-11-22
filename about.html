@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savoré - About Us</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <style>
+        :root {
+            --primary-color: #e74c3c;
+            --secondary-color: #2c3e50;
+            --accent-color: #f39c12;
+            --text-color: #333;
+            --light-bg: #f9f9f9;
+            --hover-color: #c0392b;
+            --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--light-bg);
+        }
+
+        /* Header Styles */
+        header {
+            background: rgba(211, 84, 0, 0.9);
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin: 0;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+
+        nav a:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* About Section */
+        .about {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .about h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .about h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--accent-color);
+            margin: 15px auto;
+        }
+
+        .about-content {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            margin-bottom: 40px;
+        }
+
+        .about p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .reservation-cta {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background: var(--hover-color);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--secondary-color);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            
+            .about-content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Savoré</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="about">
+        <h2>Our Story</h2>
+        
+        <div class="about-content">
+            <p>Savoré is a contemporary London restaurant dedicated to simple, seasonal cooking with British ingredients at its heart.</p>
+            
+            <p>Established in 2025 in the heart of London, we focus on creating memorable dining experiences through exceptional food, warm service, and a welcoming atmosphere.</p>
+            
+            <p>Our menu changes with the seasons, showcasing the best produce from local suppliers and London markets. We believe in letting quality ingredients speak for themselves.</p>
+            
+            <h3>Our Location</h3>
+            <p>123 Culinary Street<br>
+            London, W1B 4HQ<br>
+            Open Tuesday-Sunday from 5pm</p>
+            
+            <h3>Our Philosophy</h3>
+            <p>Good food doesn't need to be complicated. We focus on:</p>
+            <ul>
+                <li>Seasonal British ingredients</li>
+                <li>Simple, elegant preparations</li>
+                <li>Warm, attentive service</li>
+                <li>A comfortable, welcoming space</li>
+            </ul>
+
+            <div class="reservation-cta">
+                <a href="index.html" class="btn">Book a Table</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Savoré London • 123 Culinary Street, W1B 4HQ</p>
+        <p>Open Tuesday-Sunday from 5pm</p>
+        <p>&copy; 2025 Savoré. All rights reserved.</p>
+    </footer>
+</body>
+</html>
