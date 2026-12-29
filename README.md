@@ -23,4 +23,4 @@ Savoré is a fictional restaurant created for this project. The email address an
 
 ## View it
 
-Live at: https://harshitishero.github.io/savore-restaurant-website/
+Live at: https://choudhary-harshit.github.io/savore-restaurant-website/
